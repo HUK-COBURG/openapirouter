@@ -1,9 +1,9 @@
 module github.com/huk-coburg/openapirouter
 
-go 1.25
+go 1.26
 
 require (
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/stretchr/testify v1.12.1
 )
 
